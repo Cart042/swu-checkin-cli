@@ -2,6 +2,7 @@
 
 # swu-checkin-cli
 
+**学校改变了签到流程，此项目已不可用**
 西南大学自动打卡命令行工具，使用浏览器登录，支持多账号、数字菜单、Docker、GitHub Actions 和多通道推送。
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
